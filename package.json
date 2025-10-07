@@ -1,0 +1,14 @@
+{
+  "name": "ai-web-overlay",
+  "version": "1.0.0",
+  "description": "AI-powered Chrome extension for overlaying witty comments on web content.",
+  "main": "background.js",
+  "scripts": {
+    "build": "esbuild src/content.js --bundle --outfile=content.js --format=iife && esbuild src/background.js --bundle --outfile=background.js --format=iife && esbuild src/options.js --bundle --outfile=options.js --format=iife && cp -R assets ./",
+    "watch": "npm run build && (onchange 'src/**/*.js' -- npm run build)"
+  },
+  "devDependencies": {
+    "esbuild": "^0.20.0",
+    "onchange": "^7.1.0"
+  }
+}

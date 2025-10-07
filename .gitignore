@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+
+# Build outputs (we commit these for easy Chrome loading)
+# Uncomment if you want to gitignore built files:
+# content.js
+# background.js
+# options.js
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# API keys (IMPORTANT: Never commit your API key!)
+# Make sure to replace YOUR_API_KEY_HERE before committing
+*.env
+.env.local
+.env.*.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Documentation videos (large files)
+documentation/*.mov
+documentation/*.mp4
